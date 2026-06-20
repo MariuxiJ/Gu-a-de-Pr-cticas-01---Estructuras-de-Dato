@@ -1,0 +1,15 @@
+C:\Users\PC-PR\Desktop\Estructura_de_Datos\Guia_Practia1\bin\Debug\net10.0\Guia_Practia1.exe
+C:\Users\PC-PR\Desktop\Estructura_de_Datos\Guia_Practia1\bin\Debug\net10.0\Guia_Practia1.deps.json
+C:\Users\PC-PR\Desktop\Estructura_de_Datos\Guia_Practia1\bin\Debug\net10.0\Guia_Practia1.runtimeconfig.json
+C:\Users\PC-PR\Desktop\Estructura_de_Datos\Guia_Practia1\bin\Debug\net10.0\Guia_Practia1.dll
+C:\Users\PC-PR\Desktop\Estructura_de_Datos\Guia_Practia1\bin\Debug\net10.0\Guia_Practia1.pdb
+C:\Users\PC-PR\Desktop\Estructura_de_Datos\Guia_Practia1\obj\Debug\net10.0\Guia_Practia1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC-PR\Desktop\Estructura_de_Datos\Guia_Practia1\obj\Debug\net10.0\Guia_Practia1.AssemblyInfoInputs.cache
+C:\Users\PC-PR\Desktop\Estructura_de_Datos\Guia_Practia1\obj\Debug\net10.0\Guia_Practia1.AssemblyInfo.cs
+C:\Users\PC-PR\Desktop\Estructura_de_Datos\Guia_Practia1\obj\Debug\net10.0\Guia_Practia1.csproj.CoreCompileInputs.cache
+C:\Users\PC-PR\Desktop\Estructura_de_Datos\Guia_Practia1\obj\Debug\net10.0\Guia_Practia1.sourcelink.json
+C:\Users\PC-PR\Desktop\Estructura_de_Datos\Guia_Practia1\obj\Debug\net10.0\Guia_Practia1.dll
+C:\Users\PC-PR\Desktop\Estructura_de_Datos\Guia_Practia1\obj\Debug\net10.0\refint\Guia_Practia1.dll
+C:\Users\PC-PR\Desktop\Estructura_de_Datos\Guia_Practia1\obj\Debug\net10.0\Guia_Practia1.pdb
+C:\Users\PC-PR\Desktop\Estructura_de_Datos\Guia_Practia1\obj\Debug\net10.0\Guia_Practia1.genruntimeconfig.cache
+C:\Users\PC-PR\Desktop\Estructura_de_Datos\Guia_Practia1\obj\Debug\net10.0\ref\Guia_Practia1.dll
